@@ -1,6 +1,6 @@
 ---
 $schema: https://straion.com/schemas/rule/v1.json
-id: eac0a5bf-ea73-4785-b083-76a4d252bbfg
+id: eac0a5bf-ea73-4785-b083-76a4d252bbff
 meta:
   tags:
     - dependencies
